@@ -1,0 +1,12 @@
+{
+    "code-runner.executorMap": {
+        "c": "chcp 65001 > nul && cd $dir && gcc -finput-charset=UTF-8 -fexec-charset=UTF-8 $fileName -o $fileNameWithoutExt.exe && .\\$fileNameWithoutExt.exe"
+    },
+    "code-runner.runInTerminal": true,
+    "code-runner.clearPreviousOutput": false,
+    "code-runner.showExecutionMessage": false,
+    "c-cpp-compile-run.c-flags": "-Wall -Wextra -g3 -finput-charset=UTF-8 -fexec-charset=UTF-8",
+    "c-cpp-compile-run.cpp-flags": "-Wall -Wextra -g3 -finput-charset=UTF-8 -fexec-charset=UTF-8",
+    "c-cpp-compile-run.custom-run-prefix": "chcp 65001 | Out-Null;",
+    "git.ignoreLimitWarning": true
+}

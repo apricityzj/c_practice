@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//dev/**)",
+      "Bash(ls -la /c/Users/Lenovo/.git 2>/dev/null | head -5)",
+      "Read(//c/Users/Lenovo/.git/**)",
+      "Bash(rm -rf /c/Users/Lenovo/.git)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\Lenovo\\.git"
+    ]
+  }
+}
