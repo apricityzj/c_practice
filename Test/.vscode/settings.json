@@ -1,8 +1,0 @@
-{
-    "code-runner.executorMap": {
-        "c": "chcp 65001 > nul && cd ${workspaceFolder}/Test && gcc -finput-charset=UTF-8 -fexec-charset=UTF-8 $fileName -o output/$fileNameWithoutExt.exe && output/$fileNameWithoutExt.exe"
-    },
-    "code-runner.runInTerminal": true,
-    "code-runner.clearPreviousOutput": false,
-    "code-runner.showExecutionMessage": false
-}

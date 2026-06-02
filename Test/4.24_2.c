@@ -9,4 +9,5 @@ int main()
 {
     // void *p(void) = func;
     // p();
+    f
 }

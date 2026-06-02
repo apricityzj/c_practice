@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gcc -Wall -Wextra -std=c99 -o c:/Users/Lenovo/Desktop/c/project/tree/main.exe c:/Users/Lenovo/Desktop/c/project/tree/main.c c:/Users/Lenovo/Desktop/c/project/tree/tree.c)",
+      "Bash(c:/Users/Lenovo/Desktop/c/project/tree/main.exe)",
+      "Bash(gcc app.c -o app.exe -Wall)",
+      "Bash(start app.exe)"
+    ]
+  }
+}

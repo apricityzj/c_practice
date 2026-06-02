@@ -1,0 +1,20 @@
+{
+  "name": "my_tetris",
+  "version": "1.0.0",
+  "description": "用 temp 而不是直接改 board 的原因：**活动方块还没落地**，不能写进 board。temp 把\"固定的 + 活动的\"临时合并，只用于显示。",
+  "main": "build_ppt.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "pptxgenjs": "^4.0.1",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "react-icons": "^5.6.0",
+    "sharp": "^0.34.5"
+  }
+}

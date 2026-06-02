@@ -2,108 +2,32 @@
     "version": "2.0.0",
     "tasks": [
         {
-            "label": "编译 resizable_array 项目",
-            "type": "shell",
-            "command": "gcc",
+            "type": "cppbuild",
+            "label": "C/C++: gcc.exe 生成活动文件",
+            "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe",
             "args": [
+                "-fdiagnostics-color=always",
                 "-finput-charset=UTF-8",
                 "-fexec-charset=UTF-8",
-                "-I",
-                "include",
-                "src/main.c",
-                "src/resizable_array.c",
-                "-o",
-                "output/main.exe"
+                "-g",
+                "-I", "C:\\msys64\\ucrt64\\include",
+                "${fileDirname}\\*.c",
+                "-o", "${fileDirname}\\main.exe",
+                "-L", "C:\\msys64\\ucrt64\\lib",
+                "-lraylib",
+                "-lopengl32",
+                "-lgdi32",
+                "-lwinmm"
             ],
             "options": {
-                "cwd": "${workspaceFolder}/resizable_array"
+                "cwd": "${fileDirname}"
             },
-            "group": {
-                "kind": "build",
-                "isDefault": false
-            },
-            "presentation": {
-                "echo": true,
-                "reveal": "always",
-                "focus": false,
-                "panel": "shared"
-            },
-            "problemMatcher": [
-                "$gcc"
-            ]
-        },
-        {
-            "label": "编译 Test 当前文件到 output",
-            "type": "shell",
-            "command": "gcc",
-            "args": [
-                "-finput-charset=UTF-8",
-                "-fexec-charset=UTF-8",
-                "${file}",
-                "-o",
-                "${workspaceFolder}/Test/output/${fileBasenameNoExtension}.exe"
-            ],
-            "options": {
-                "cwd": "${workspaceFolder}/Test"
-            },
+            "problemMatcher": ["$gcc"],
             "group": {
                 "kind": "build",
                 "isDefault": true
             },
-            "presentation": {
-                "echo": true,
-                "reveal": "always",
-                "focus": false,
-                "panel": "shared"
-            },
-            "problemMatcher": [
-                "$gcc"
-            ]
-        },
-        {
-            "label": "编译并运行 Test 当前文件",
-            "type": "shell",
-            "command": "powershell",
-            "args": [
-                "-Command",
-                "chcp 65001 > $null; gcc -finput-charset=UTF-8 -fexec-charset=UTF-8 '${file}' -o '${workspaceFolder}/Test/output/${fileBasenameNoExtension}.exe'; if ($?) { & '${workspaceFolder}/Test/output/${fileBasenameNoExtension}.exe' }"
-            ],
-            "options": {
-                "cwd": "${workspaceFolder}/Test"
-            },
-            "group": {
-                "kind": "build"
-            },
-            "presentation": {
-                "echo": true,
-                "reveal": "always",
-                "focus": true,
-                "panel": "shared"
-            },
-            "problemMatcher": [
-                "$gcc"
-            ]
-        },
-        {
-            "label": "编译并运行 resizable_array",
-            "type": "shell",
-            "command": "powershell",
-            "args": [
-                "-Command",
-                "chcp 65001 > $null; cd '${workspaceFolder}/resizable_array'; gcc -finput-charset=UTF-8 -fexec-charset=UTF-8 -I include src/main.c src/resizable_array.c -o output/main.exe; if ($?) { ./output/main.exe }"
-            ],
-            "group": {
-                "kind": "build"
-            },
-            "presentation": {
-                "echo": true,
-                "reveal": "always",
-                "focus": false,
-                "panel": "shared"
-            },
-            "problemMatcher": [
-                "$gcc"
-            ]
+            "detail": "Build all .c files with raylib"
         }
     ]
 }

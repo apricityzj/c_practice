@@ -1,8 +1,0 @@
-{
-    "code-runner.executorMap": {
-        "c": "chcp 65001 > nul && cd ${workspaceFolder} && gcc -finput-charset=UTF-8 -fexec-charset=UTF-8 -I include src/main.c src/resizable_array.c -o output/main.exe && output/main.exe"
-    },
-    "code-runner.runInTerminal": true,
-    "code-runner.clearPreviousOutput": false,
-    "code-runner.showExecutionMessage": false
-}

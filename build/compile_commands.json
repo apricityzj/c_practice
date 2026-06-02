@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/Lenovo/Desktop/c/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe  @CMakeFiles/main.dir/includes_C.rsp  -finput-charset=UTF-8 -fexec-charset=UTF-8 -g -o CMakeFiles\\main.dir\\src\\main.c.obj -c C:\\Users\\Lenovo\\Desktop\\c\\project\\resizable_array\\src\\main.c",
+  "file": "C:/Users/Lenovo/Desktop/c/project/resizable_array/src/main.c",
+  "output": "CMakeFiles/main.dir/src/main.c.obj"
+},
+{
+  "directory": "C:/Users/Lenovo/Desktop/c/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe  @CMakeFiles/main.dir/includes_C.rsp  -finput-charset=UTF-8 -fexec-charset=UTF-8 -g -o CMakeFiles\\main.dir\\src\\resizable_array.c.obj -c C:\\Users\\Lenovo\\Desktop\\c\\project\\resizable_array\\src\\resizable_array.c",
+  "file": "C:/Users/Lenovo/Desktop/c/project/resizable_array/src/resizable_array.c",
+  "output": "CMakeFiles/main.dir/src/resizable_array.c.obj"
+}
+]
